@@ -1,0 +1,14 @@
+services:
+  churn-api:
+    build: .
+    image: churn-backend
+    ports:
+      - "127.0.0.1:8000:8000"
+
+  churn-ui:
+    build: ./frontend
+    image: churn-frontend
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      - churn-api
