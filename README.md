@@ -1,5 +1,14 @@
 # Customer Churn Prediction
 
+## Live Demo
+
+- [Try the Live Application](https://customer-churn-frontend-egk8.onrender.com/)
+- [API Documentation (Swagger UI)](https://customer-churn-api-qm62.onrender.com/docs)
+
+> Note: The backend is hosted on Render's free tier.
+> The first prediction after inactivity may take a minute or longer
+> as the server wakes up.
+
 An end-to-end machine learning application that predicts whether a telecom customer is likely to churn (leave the service). The project combines exploratory data analysis, a trained Random Forest classifier, a REST API, a React interface, and containerized deployment using Docker Compose.
 
 ## Overview
