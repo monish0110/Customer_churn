@@ -1,6 +1,8 @@
 import type { CustomerData, PredictionResponse } from "./types/customer";
 
-const apiBase = (import.meta.env.VITE_API_URL || "/api").replace(/\/$/, "");
+const apiBase = (
+  import.meta.env.VITE_API_BASE_URL || "/api"
+).replace(/\/+$/, "");
 
 function isPrediction(value: unknown): value is PredictionResponse {
   if (!value || typeof value !== "object") return false;
