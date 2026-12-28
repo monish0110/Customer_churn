@@ -251,7 +251,7 @@ The backend includes automated API tests covering successful predictions and inv
 - Model performance is based on a held-out split of the IBM dataset and may not generalize to other telecom providers.
 - The predicted probability has not been established as a calibrated real-world risk estimate.
 - Features such as customer lifetime value (CLTV) should be checked for availability at prediction time to avoid data leakage in a real deployment.
-- Future improvements include probability calibration, cost-sensitive threshold selection, monitoring for data drift, cloud deployment, and automated CI/CD.
+- Future improvements include probability calibration, cost-sensitive threshold selection, monitoring for data drift, and automated CI/CD.
 
 ## Author
 
